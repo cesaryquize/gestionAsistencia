@@ -1,0 +1,82 @@
+/* public/css/layout.css */
+
+/* Reseteo básico para quitar márgenes */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* Un fondo claro para la página */
+}
+
+/* Estilo del Header (la barra azul) */
+.main-header {
+    background-color: #0d2a4a; /* Un color oscuro como el de ClassGo */
+    padding: 1rem 2rem;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between; /* Espacia los elementos */
+    align-items: center;
+}
+
+/* Estilo del Logo */
+.nav-logo {
+    text-decoration: none;
+    /* Quitamos font-size, font-weight, color... ya no aplican */
+}
+
+/* Estilo del menú de enlaces */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin-left: 1.5rem;
+}
+
+.nav-menu a {
+    color: #f1f1f1; /* Un blanco un poco más suave */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #4fc3f7; /* Un color de acento al pasar el ratón */
+}
+
+/* Estilo de la sección de usuario (Ingresar) */
+.btn-ingresar {
+    background-color: white;
+    color: #0d2a4a;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ingresar:hover {
+    background-color: #eee;
+}
+
+/* Estilo del contenedor del contenido principal */
+.main-content {
+    /* Dejamos espacio para que el contenido 
+       no sea tapado por el formulario.css */
+    padding: 2rem; 
+}
+
+/* Estilo para la imagen del logo */
+.nav-logo img {
+    height: 40px;  /* <-- ¡Ajusta este alto como necesites! */
+
+    width: auto;   /* Mantiene la proporción */
+    display: block; /* Evita espacios raros alrededor de la imagen */
+}

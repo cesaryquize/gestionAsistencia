@@ -1,0 +1,17 @@
+<?php
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Cargo extends Model
+{
+    use HasFactory;
+
+    protected $primaryKey = 'id_Cargo';
+
+    public function usuarios()
+    {
+        return $this->hasMany(Usuario::class, 'id_cargo', 'id_Cargo');
+    }
+}
